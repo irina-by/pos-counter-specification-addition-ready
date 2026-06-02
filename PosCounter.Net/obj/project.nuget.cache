@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "YqY0lhvkmhc=",
+  "success": true,
+  "projectFilePath": "E:\\Yandex.Disk-ananchenkoiren\\TatbelGit\\Pos_counter addition\\PosCounter.Net\\PosCounter.Net.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net46\\1.0.3\\microsoft.netframework.referenceassemblies.net46.1.0.3.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\system.valuetuple\\4.5.0\\system.valuetuple.4.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}
